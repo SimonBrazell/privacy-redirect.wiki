@@ -1,5 +1,3 @@
-# Privacy Policy for Privacy Redirect
-
 **I solemnly swear this extension is up to only good! 🙂**
 
 Privacy Redirect does not collect any Personal Information of any kind.

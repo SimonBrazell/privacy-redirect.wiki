@@ -1,1 +1,1 @@
-Welcome to the privacy-redirect wiki!
+* [Privacy Policy](https://github.com/SimonBrazell/privacy-redirect/wiki/Privacy-Policy)
